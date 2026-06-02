@@ -1,16 +1,14 @@
-# Hi 👋, I'm Manoj K
+# Hi, I'm Manoj K
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;AI+%26+Data+Science+Engineer;AWS+Certified+Cloud+Practitioner;Java+%7C+Spring+Boot+%7C+React+%7C+Angular;Building+Scalable+Enterprise+Applications" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;AI+%26+Data+Science+Graduate;AWS+Certified+Cloud+Practitioner;Java+%7C+Python+%7C+Spring+Boot+%7C+React+%7C+Angular;Building+Scalable+Enterprise+Applications" alt="Typing SVG" />
 
 </div>
 
 ---
 
 <div align="center">
-
-### 🚀 Full Stack Developer | AI & Data Science Engineer | AWS Certified
 
 📍 Tamil Nadu, India
 🎓 B.Tech Artificial Intelligence & Data Science
