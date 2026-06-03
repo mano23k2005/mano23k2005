@@ -131,42 +131,6 @@ Full-stack application providing real-time GST, VAT and commodity updates.
 
 ---
 
-### 🎵 Spotify Clone
-
-Modern music streaming platform clone.
-
-**Features**
-
-* Authentication
-* Playlists
-* Music Player
-* Routing
-* Responsive UI
-
-**Tech Stack**
-
-`React` `Node.js` `MongoDB`
-
----
-
-### 🏥 Hospital Management System
-
-Enterprise-grade healthcare platform.
-
-**Modules**
-
-* Pediatrics Assessment
-* EMR Management
-* Patient Records
-* Angular Frontend
-* Spring Boot Backend
-
-**Tech Stack**
-
-`Angular` `Spring Boot` `MySQL`
-
----
-
 ## 🏆 Achievements
 
 🥇 Winner - Technical Paper Presentation
