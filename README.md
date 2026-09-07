@@ -1,225 +1,158 @@
-# Hi, I'm Manoj K
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer;AI+%26+Data+Science+Graduate;AWS+Certified+Cloud+Practitioner;Java+%7C+Python+%7C+Spring+Boot+%7C+React+%7C+Angular;Building+Scalable+Enterprise+Applications" alt="Typing SVG" />
+# 👋 Hi, I'm Manoj K
 
-</div>
+### 🐍 Python Developer | 💻 Aspiring Full-Stack Developer
 
----
-
-<div align="center">
+B.Tech Artificial Intelligence & Data Science Graduate
 
 📍 Tamil Nadu, India
-🎓 B.Tech Artificial Intelligence & Data Science
-☁ AWS Certified Cloud Practitioner
-💡 Passionate about Software Development, Data Analytics & AI Solutions
+
+<p>
+  <a href="https://linkedin.com/in/mjmano03">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="mailto:mano23k2005@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+</p>
 
 </div>
 
 ---
 
-## 💫 About Me
+## 👨‍💻 About Me
 
-```yaml
-Name: Manoj K
-Education: B.Tech - Artificial Intelligence & Data Science
-CGPA: 7.75
-Location: Tamil Nadu, India
-
-Current Focus:
-  - Enterprise Application Development
-  - Full Stack Web Development
-  - Artificial Intelligence & Machine Learning
-  - Data Analytics
-
-Learning:
-  - Spring Boot
-  - Angular
-  - System Design
-  - Cloud Technologies
-
-Career Goal:
-  Software Developer | Full Stack Developer | Data Analyst
-```
+- 🎓 B.Tech in Artificial Intelligence & Data Science
+- 🐍 Currently focusing on **Python Development**
+- 🌐 Learning **Full-Stack Web Development**
+- 🗄️ Interested in **SQL & Backend Development**
+- 🤖 Background in **AI, Machine Learning & Data Analysis**
+- ☁️ AWS Certified Cloud Practitioner
+- 🚀 Building practical projects and improving every day
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Skills
 
-### Programming Languages
+### 💻 Programming
+`Python` `Java` `JavaScript` `SQL`
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,javascript" />
-</p>
+### 🌐 Web Development
+`HTML` `CSS` `React.js` `Node.js` `REST APIs`
 
-### Frontend Development
+### 🗄️ Databases
+`MySQL` `MongoDB`
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css,js" />
-</p>
+### 🤖 AI & Data
+`Machine Learning` `Pandas` `NumPy` `Scikit-Learn` `Power BI` `Excel`
 
-### Backend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs" />
-</p>
-
-### Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-</p>
-
-### Cloud & DevOps
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,git,github,vercel" />
-</p>
-
-### Data Science & Analytics
-
-<p>
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas)
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy)
-
-![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge\&logo=scikitlearn)
-
-![PowerBI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge\&logo=powerbi)
-
-</p>
+### ☁️ Tools & Cloud
+`Git` `GitHub` `AWS` `Vercel`
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-### 🍽 Restaurant Rating Prediction
+### 🍽️ Restaurant Rating Prediction
 
-Machine Learning project that predicts restaurant ratings using Python and Scikit-Learn.
+Machine learning project for predicting restaurant ratings.
 
-**Highlights**
+**Tech:** `Python` `Pandas` `NumPy` `Scikit-Learn` `Matplotlib`
 
-* Dataset with 9500+ records
-* 85% prediction accuracy
-* Feature Engineering
-* Multiple Regression Models
-* Data Visualization
-
-**Tech Used**
-
-`Python` `Scikit-Learn` `Pandas` `NumPy` `Matplotlib`
+- 📊 9,500+ restaurant records
+- 🔹 Data preprocessing & feature engineering
+- 🔹 Regression model implementation
+- 🔹 Data analysis & visualization
 
 ---
 
 ### 💰 Smart Tax Portal
 
-Full-stack application providing real-time GST, VAT and commodity updates.
+Full-stack web application combining tax tools, real-time precious metal
+prices, and an AI-powered assistant.
 
-**Highlights**
+**Tech:** `React.js` `Node.js` `MongoDB` `REST APIs` `AWS` `Vercel`
 
-* Real-time Tax Updates
-* Admin Dashboard
-* AI-Based Tax Prediction
-* Automated Alerts
-* AWS Deployment
+- 🪙 Real-time Gold & Silver rates
+- 🧮 GST & Tax calculators
+- 🤖 AI-powered assistant
+- 📊 Interactive dashboard
+- 🔌 External API integration
 
-**Tech Used**
+---
 
-`React.js` `Node.js` `MongoDB` `AWS` `Vercel`
+## 💼 Internship
+
+### 🔹 Risk Analyst Intern — WoRisGo
+
+- 📊 Collected and organized real-time risk-related data
+- 🔍 Validated and cross-checked information
+- ⚠️ Classified risks as Low / Medium / High
+- 📑 Maintained state-wise Excel data
+- 🖥️ Updated validated information in Threat Prism
+- 📈 Supported analysis and reporting
+
+**Skills:** `Excel` `Data Analysis` `Data Validation` `Risk Assessment`
 
 ---
 
 ## 🏆 Achievements
 
-🥇 Winner - Technical Paper Presentation
-
-🏅 Top 100 National Finalist - Hackathon
-
-🏅 Top 10 Finalist - Hackathon
-
-🥇 Republic Day Parade Winner 2025
-
-🥈 Republic Day Parade Runner-Up 2023 & 2024
+- 🥇 Winner — Technical Paper Presentation
+- 🏅 Top 100 National Finalist — Hackathon
+- 🏅 Top 10 Finalist — Hackathon
+- 🥇 Republic Day Parade Winner — 2025
+- 🥈 Republic Day Parade Runner-Up — 2023 & 2024
 
 ---
 
 ## 📜 Certifications
 
-✅ AWS Certified Cloud Practitioner
-
-✅ NPTEL Cloud Computing
-
-✅ Python Programming - GUVI IITM
+- ☁️ AWS Certified Cloud Practitioner
+- ☁️ NPTEL — Cloud Computing
+- 🐍 Python Programming — GUVI IITM
 
 ---
 
-## 📊 GitHub Analytics
+## 📚 Currently Learning
+
+`Advanced Python` → `SQL` → `JavaScript` → `React.js` → `Python Backend` → `REST APIs`
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=mano23k2005\&theme=tokyonight\&show_icons=true)
+<img height="165"
+src="https://github-readme-stats.vercel.app/api?username=mano23k2005&show_icons=true&theme=tokyonight&hide_border=true" />
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=mano23k2005\&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mano23k2005\&layout=compact\&theme=tokyonight)
+<img height="165"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=mano23k2005&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+## 📫 Connect With Me
 
 <div align="center">
-
-[![Manoj's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=mano23k2005\&theme=tokyo-night)]
-
-</div>
-
----
-
-## 🎯 2026 Goals
-
-* ✅ Graduate with Strong Technical Foundation
-* 🔄 Become Full Stack Developer
-* 🔄 Master Spring Boot & Angular
-* 🔄 Build Enterprise Applications
-* 🔄 Contribute to Open Source
-* 🔄 Secure Software Development Role
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
 
 <a href="https://linkedin.com/in/mjmano03">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
 <a href="mailto:mano23k2005@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
-
-<a href="https://github.com/mano23k2005">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-### 💡 "Transforming Ideas into Scalable Solutions"
-
-![Profile Views](https://komarev.com/ghpvc/?username=mano23k2005\&color=blueviolet\&style=for-the-badge)
 
 </div>
 
 ---
 
-⭐ If you like my work, feel free to connect and collaborate!
+<div align="center">
+
+### 🐍 Learn • Build • Improve • Grow
 
 </div>
